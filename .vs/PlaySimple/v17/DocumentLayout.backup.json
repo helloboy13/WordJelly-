@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Unity\\PlaySimple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|C:\\Projects\\Unity\\PlaySimple\\assets\\script\\startmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\startmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|c:\\projects\\unity\\playsimple\\assets\\script\\wordlelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\wordlelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|C:\\Projects\\Unity\\PlaySimple\\assets\\script\\lettertile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C326AE0-17EB-C1DF-4D29-DECA1A0290E2}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\lettertile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LetterTile.cs",
+              "DocumentMoniker": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\LetterTile.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LetterTile.cs",
+              "ToolTip": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\LetterTile.cs",
+              "RelativeToolTip": "Assets\\Script\\LetterTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T19:30:58.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WordleLogic.cs",
+              "DocumentMoniker": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\WordleLogic.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\WordleLogic.cs",
+              "ToolTip": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\WordleLogic.cs",
+              "RelativeToolTip": "Assets\\Script\\WordleLogic.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAcwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T19:15:24.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StartManagement.cs",
+              "DocumentMoniker": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\StartManagement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\StartManagement.cs",
+              "ToolTip": "C:\\Projects\\Unity\\PlaySimple\\Assets\\Script\\StartManagement.cs",
+              "RelativeToolTip": "Assets\\Script\\StartManagement.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T18:44:07.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
